@@ -14,7 +14,7 @@ If you use the Mal-O-RAN concept and/or the framework in your research, please c
 
 The official bibtex is reported here:
 
-```
+```text
 @article{LACAVA2025111727,
 	title        = {{How to Poison an xApp: Dissecting Backdoor Attacks to Deep Reinforcement Learning in Open Radio Access Networks}},
 	author       = {Andrea Lacava and Stefano Maxenti and Leonardo Bonati and Salvatore D’Oro and Alina Oprea and Tommaso Melodia and Francesco Restuccia},
@@ -42,9 +42,9 @@ It is composed of three different entities:
 
 ## Usage
 
-Before starting, download your dataset. In this work, we used the Col-O-RAN datasetand we cloned [this repository](https://github.com/wineslab/colosseum-oran-coloran-dataset). Insert the parent folder of the dataset in the [build script](./docker/build_adv_ai.sh).
+Before starting, download your dataset. In this work, we used the Col-O-RAN datasetand we cloned [this repository](https://github.com/wineslab/colosseum-oran-coloran-dataset). Insert the parent folder of the dataset in the [build script](./docker/build.sh).
 
-1) Run `export PYTHONPATH=/workspace/adv-ai/src` on your terminal if there are path issues
+1) Run `export PYTHONPATH=/workspace/mal-o-ran/src` on your terminal if there are path issues
 
 2) Insert your `WANDB_API_KEY` in `.src/utils/constants.py`
 
